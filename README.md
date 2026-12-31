@@ -61,3 +61,8 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 # Inventaris-Sekolah
 Proyek akhir dan UKK
 >>>>>>> 801be38221fef23d988dec4ebf0f17fd675f5da4
+
+## Informasi Project
+
+Project Inventaris Sekolah
+Dikerjakan bersama oleh kelompok.
